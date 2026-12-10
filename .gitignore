@@ -1,0 +1,8 @@
+/作品/
+/.short-drama/
+/.codex/
+/.env
+/.env.*
+/long-form-comic-drama-skills-*.zip
+__pycache__/
+*.py[cod]
